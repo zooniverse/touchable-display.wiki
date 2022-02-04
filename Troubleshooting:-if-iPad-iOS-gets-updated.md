@@ -1,3 +1,5 @@
+If iOS version on the iPad is upgraded to a newer version than the app is used to:
+
 - Pull the touchable-display code into xCode on a dev machine
 - Update the build targets to whatever iOS version the iPad is using
 - Commit whatever code changes are made to get on the current iOS version (assuming everything works)
